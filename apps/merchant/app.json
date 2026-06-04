@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "سوبر آب - المزود",
+    "slug": "superapp-merchant",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "superappmerchant",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": { "backgroundColor": "#7C3AED" },
+    "plugins": ["expo-router"],
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#7C3AED" } }
+  }
+}

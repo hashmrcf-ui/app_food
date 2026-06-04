@@ -1,0 +1,22 @@
+{
+  "name": "superapp",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "backend:dev": "pnpm --filter @superapp/backend dev",
+    "customer": "pnpm --filter @superapp/customer start",
+    "merchant": "pnpm --filter @superapp/merchant start",
+    "driver": "pnpm --filter @superapp/driver start"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.3",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

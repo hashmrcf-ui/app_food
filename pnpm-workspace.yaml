@@ -1,0 +1,7 @@
+packages:
+  - "apps/customer"
+  - "apps/merchant"
+  - "apps/driver"
+  - "packages/*"
+  # ملاحظة: apps/medusa مشروع مستقل بمدير حزم خاص (npm) — لا يُدار ضمن pnpm workspace
+  # apps/server و apps/backend: مجلدات فارغة من محاولات تثبيت سابقة (مقفلة مؤقتاً من فهرسة Windows)
