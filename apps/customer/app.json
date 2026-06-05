@@ -8,12 +8,23 @@
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "backgroundColor": "#0EA5A4"
+      "backgroundColor": "#06C167"
     },
     "plugins": ["expo-router"],
-    "ios": { "supportsTablet": true },
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.afaqai.superapp.customer" },
     "android": {
-      "adaptiveIcon": { "backgroundColor": "#0EA5A4" }
+      "package": "com.afaqai.superapp.customer",
+      "adaptiveIcon": { "backgroundColor": "#06C167" },
+      "config": {
+        "googleMaps": {
+          "apiKey": "PUT_GOOGLE_MAPS_ANDROID_API_KEY_HERE"
+        }
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "SET_AFTER_eas_init"
+      }
     }
   }
 }
