@@ -6,14 +6,44 @@
     "orientation": "portrait",
     "scheme": "superappcustomer",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "newArchEnabled": false,
     "splash": {
-      "backgroundColor": "#0EA5A4"
+      "backgroundColor": "#06C167"
     },
-    "plugins": ["expo-router"],
-    "ios": { "supportsTablet": true },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "kotlinVersion": "1.9.25"
+          }
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.afaqai.superapp.customer"
+    },
     "android": {
-      "adaptiveIcon": { "backgroundColor": "#0EA5A4" }
-    }
+      "package": "com.afaqai.superapp.customer",
+      "adaptiveIcon": {
+        "backgroundColor": "#06C167"
+      },
+      "config": {
+        "googleMaps": {
+          "apiKey": "PUT_GOOGLE_MAPS_ANDROID_API_KEY_HERE"
+        }
+      }
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "80edcce9-8445-42d6-9904-4ac12c2c99a4"
+      }
+    },
+    "owner": "hashem_k"
   }
 }
